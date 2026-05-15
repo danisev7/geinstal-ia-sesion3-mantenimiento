@@ -1,0 +1,32 @@
+/usr/local/lib/python3.10/dist-packages/openpyxl/reader/workbook.py:118: UserWarning: Print area cannot be set to Defined name: 'OT''s'!$A:$L.
+  warn(f"Print area cannot be set to Defined name: {defn.value}.")
+/usr/local/lib/python3.10/dist-packages/openpyxl/reader/workbook.py:118: UserWarning: Print area cannot be set to Defined name: 'Ejemplo Obra en curso'!$A:$AG.
+  warn(f"Print area cannot be set to Defined name: {defn.value}.")
+=== ACTUALIZACIÓN MAESTRO 'Ejemplo obra en curso' ===
+Planning: 9 entradas leídas.
+OT's catálogo: 23 OTs.
+Planning agrupado: 6 OTs únicas → 11988, 14550, 15173, 15992, 15994, 16466.
+Maestro: última fila datos = 14 (OT=18076). Fila TOTAL = 16. OTs ya presentes: ['16955', '17155', '17371', '17778', '17797', '18076'].
+OTs candidatas no presentes en maestro → 6 altas.
+Bloque A15:AG17 desplazado 6 filas hacia abajo → ahora en filas 21..23.
+Maestro guardado: /sessions/keen-festive-shannon/mnt/sesion3-mantenimiento/3/Ejemplo obra en curso - ACTUALIZADO.xlsx
+
+=== ALTAS AÑADIDAS (6) ===
+  Fila 15: OT=11988 | DPT=14 | Presupuesto sumado=4952 | K-F16=(vacía, OT no en catálogo) | filas_Planning=[3]
+  Fila 16: OT=14550 | DPT=20 | Presupuesto sumado=1988.99 | K-F16=(vacía, OT no en catálogo) | filas_Planning=[4]
+  Fila 17: OT=15173 | DPT=20 | Presupuesto sumado=23973.16 | K-F16=(vacía, OT no en catálogo) | filas_Planning=[5]
+  Fila 18: OT=15992 | DPT=21 | Presupuesto sumado=119315.6 | K-F16=(vacía, OT no en catálogo) | filas_Planning=[6]
+  Fila 19: OT=15994 | DPT=21 | Presupuesto sumado=852950.67 | K-F16=(vacía, OT no en catálogo) (otros clientes en Planning: VESTA REHABILITACIÓN, S.L.) | filas_Planning=[7, 8, 9]
+  Fila 20: OT=16466 | DPT=21 | Presupuesto sumado=866480.0399999999 | K-F16=(vacía, OT no en catálogo) | filas_Planning=[10, 11]
+
+=== Nº OT de cada nueva fila ===
+11988, 14550, 15173, 15992, 15994, 16466
+
+=== OTs SIN MATCH en OT's (col F vacía) ===
+  OT 11988
+  OT 14550
+  OT 15173
+  OT 15992
+  OT 15994
+  OT 16466
+Total huérfanas: 6/6

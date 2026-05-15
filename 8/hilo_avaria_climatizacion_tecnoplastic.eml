@@ -1,0 +1,524 @@
+From: Joan =?utf-8?q?Vil=C3=A0?= <jvila@geinstal.com>
+To: Marta Rovira <marta.rovira@tecnoplastic.cat>,
+ Jordi Cervera <jcervera@geinstal.com>
+Cc: Albert =?utf-8?q?Dom=C3=A8nech?= <albert.domenech@tecnoplastic.cat>,
+ Pere =?utf-8?q?Sol=C3=A0?= <psola@geinstal.com>
+Subject: RE: URGENT =?utf-8?q?=E2=80=94_Retard_lliurament_compressor_Tecnopl?=
+ =?utf-8?b?w6BzdGljIOKAlCBJTlRFUlZFTkNJw5M=?= TANCADA
+Date: Fri, 08 May 2026 17:42:00 +0200
+Message-ID: <177874530584.10.12771933800824936780@geinstal.com>
+In-Reply-To: <177874530584.10.7954615045830708584@tecnoplastic.cat>
+References: <177874530584.10.13218922299903197466@tecnoplastic.cat>
+ <177874530584.10.9365041869578754695@geinstal.com>
+ <177874530584.10.12331424819313997018@tecnoplastic.cat>
+ <177874530584.10.3184258844415032806@geinstal.com>
+ <177874530584.10.2965940286765660648@geinstal.com>
+ <177874530584.10.12504178820767226194@geinstal.com>
+ <177874530584.10.10572898558045152552@geinstal.com>
+ <177874530584.10.6209529147108405896@tecnoplastic.cat>
+ <177874530584.10.4565313777064469336@geinstal.com>
+ <177874530584.10.317299753439856904@tecnoplastic.cat>
+ <177874530584.10.2915184630676270403@hitecsa.com>
+ <177874530584.10.3671524725924940728@geinstal.com>
+ <177874530584.10.7954615045830708584@tecnoplastic.cat>
+X-Thread-Length: 14
+X-Generated-By: GEINSTAL Mantenimiento =?utf-8?b?4oCU?= generador de hilos de
+ prueba para =?utf-8?q?formaci=C3=B3n?= Cowork
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Bona tarda Marta, Jordi,
+
+Acabo de tancar la intervenci=C3=B3 a Sant Cugat. Resum:
+
+- Compressor Bitzer 6FE-50Y (de Friodirecte, lot 2026-W17) instal=C2=B7lat
+  i posat en marxa avui 8/5 a les 15:30.
+- Electroventilador condensador substitu=C3=AFt =E2=80=94 el soroll met=C3=A0=
+l=C2=B7lic ha
+  desaparegut.
+- C=C3=A0rrega de refrigerant: 3,8 kg R-410A (vam recuperar 0,2 kg m=C3=A9s d=
+el
+  previst del circuit antic, aix=C3=AD hem estalviat una mica).
+- Posada en marxa OK =E2=80=94 la refredadora arrenca els 2 compressors en
+  cascada i estabilitza la sortida d'aigua a 7 =C2=B0C en 22 minuts.
+- Pressions de treball dins de rangs (HP 28 bar, LP 8 bar a 35 =C2=B0C
+  ambient).
+- He deixat la unitat funcionant amb les 4 l=C3=ADnies d'extrusi=C3=B3 actives
+  durant 90 minuts; ning=C3=BA s'ha despenjat de toler=C3=A0ncia.
+
+Documentaci=C3=B3 entregada a Marta a la signatura del comunicat:
+- Certificat d'intervenci=C3=B3 (signat).
+- Etiqueta de c=C3=A0rrega R-410A actualitzada.
+- Garantia Bitzer 24 mesos + extensi=C3=B3 GEINSTAL fins 8/5/2028.
+
+PENDENTS de la meva banda:
+- Informe ampliat de recomanacions per al programa de manteniment
+  preventiu (com va demanar la Marta a M13). Te'l passo dilluns 11/5.
+- Coordinar amb Pere la factura definitiva =E2=80=94 l'import final coincideix
+  amb el pressupost aprovat (7.224,20 =E2=82=AC + IVA).
+
+Una =C3=BAltima cosa, Jordi =E2=80=94 el log SCADA mostrava encara una alarma=
+ E02
+intermitent residual aquest mat=C3=AD abans d'engegar; al fer la posta a
+punt s'ha esborrat. Reapareix si la pressi=C3=B3 diferencial al condensador
+puja per damunt de 1,2 bar, cosa que pot passar a l'estiu amb la
+unitat al 100% i amb la rejilla d'admissi=C3=B3 bruta. Recomano afegir al
+preventiu de juliol la neteja qu=C3=ADmica de l'intercanviador del
+condensador. Ho deixo apuntat a l'informe.
+
+Bon cap de setmana a tothom.
+
+Joan Vil=C3=A0
+
+________________________________________
+De: Marta Rovira <marta.rovira@tecnoplastic.cat>
+Enviado: Monday, 04 de May de 2026 11:08
+Para: Jordi Cervera <jcervera@geinstal.com>
+CC: Albert Dom=C3=A8nech <albert.domenech@tecnoplastic.cat>, Joan Vil=C3=A0 <=
+jvila@geinstal.com>, Pere Sol=C3=A0 <psola@geinstal.com>
+Asunto: RE: URGENT =E2=80=94 Retard lliurament compressor Tecnopl=C3=A0stic
+
+> Jordi,
+>
+> OK opci=C3=B3 Friodirecte. Els 140 =E2=82=AC ens semblen b=C3=A9 per recupe=
+rar la
+> setmana. Procedeix.
+>
+> Total aprovat actualitzat: 7.224,20 =E2=82=AC + IVA.
+>
+> Confirmeu data exacta d'intervenci=C3=B3 quan tingueu el compressor al
+> magatzem de Sant Boi (espero que dem=C3=A0 5/5 sense incidents). Volem
+> acabar la setmana amb la refredadora al 100%.
+>
+> Per cert =E2=80=94 Albert i jo hem tingut conversa amb ATC dilluns 4/5 i
+> els hem presentat l'informe d'en Joan. Reconeixen l'error d'omissi=C3=B3
+> i ens proposen compensaci=C3=B3 en forma d'un preventiu addicional el
+> juliol sense cost. Jordi, demanaria que en Joan ens fes un breu
+> informe a part =E2=80=94 nom=C3=A9s dues p=C3=A0gines =E2=80=94 amb les rec=
+omanacions de
+> millora del nostre programa de manteniment perqu=C3=A8 aix=C3=B2 no torni a
+> passar. Pressupostable a part si cal.
+>
+> Salutacions,
+> Marta
+
+________________________________________
+De: Jordi Cervera <jcervera@geinstal.com>
+Enviado: Monday, 04 de May de 2026 09:20
+Para: Marta Rovira <marta.rovira@tecnoplastic.cat>, Albert Dom=C3=A8nech <alb=
+ert.domenech@tecnoplastic.cat>
+CC: Joan Vil=C3=A0 <jvila@geinstal.com>, Pere Sol=C3=A0 <psola@geinstal.com>
+Asunto: URGENT =E2=80=94 Retard lliurament compressor Tecnopl=C3=A0stic
+
+> Marta, Albert,
+>
+> Mala not=C3=ADcia. Hitecsa m'acaba d'avisar que la unitat assignada a la
+> nostra comanda ha sortit defectuosa de f=C3=A0brica. Tenim dues opcions:
+>
+> A) Stock magatzem Madrid + transport urgent: +200 =E2=82=AC, arriba dimecres
+>    6/5 o dijous 7/5. Instal=C2=B7laci=C3=B3 divendres 8/5 o dilluns 11/5.
+>
+> B) Esperar lot 18/5: arribada 19-20/5. Instal=C2=B7laci=C3=B3 20-21/5.
+>
+> A m=C3=A9s, paral=C2=B7lelament he demanat a Friodirecte (en Ramon Aliaga) =
+si
+> t=C3=A9 stock del Bitzer 6FE-50Y. M'ha confirmat ara mateix per tel=C3=A8fon
+> que en t=C3=A9 UN al magatzem de Sant Boi. Preu lleugerament m=C3=A9s car
+> (4.295 =E2=82=AC vs 4.155 =E2=82=AC, difer=C3=A8ncia 140 =E2=82=AC). Lliura=
+ment immediat =E2=80=94 el
+> podem tenir a Sant Cugat dem=C3=A0 5/5 al mat=C3=AD. Instal=C2=B7laci=C3=B3=
+ dem=C3=A0 mateix
+> a la tarda o passat 6/5.
+>
+> La meva recomanaci=C3=B3 =C3=A9s OPCI=C3=93 FRIODIRECTE =E2=80=94 sumant tr=
+ansport urgent
+> d'Hitecsa (+200 =E2=82=AC) ja =C3=A9s m=C3=A9s car que els 140 =E2=82=AC ex=
+tra de Friodirecte
+> i una setmana m=C3=A9s r=C3=A0pid.
+>
+> Diferencial total respecte pressupost aprovat: +140 =E2=82=AC (=3D 7.224,20=
+ =E2=82=AC
+> + IVA en lloc de 7.084,20 =E2=82=AC).
+>
+> Necessito la vostra confirmaci=C3=B3 abans de les 13:00 perqu=C3=A8 Ramon em
+> pugui reservar la pe=C3=A7a.
+>
+> Jordi
+
+________________________________________
+De: Carla Mestre <carla.mestre@hitecsa.com>
+Enviado: Monday, 04 de May de 2026 08:55
+Para: Jordi Cervera <jcervera@geinstal.com>
+Asunto: Comanda 7748921 =E2=80=94 endarreriment lliurament 6FE-50Y
+
+> Bon dia Jordi,
+>
+> Et confirmo que la comanda 7748921 (Bitzer 6FE-50Y per a Tecnopl=C3=A0stic)
+> t=C3=A9 un endarreriment. Av=C3=ADs de f=C3=A0brica Alemanya =E2=80=94 la u=
+nitat assignada
+> al teu pedido va sortir defectuosa al control de qualitat final
+> divendres. El seg=C3=BCent lot ja produ=C3=AFt est=C3=A0 reservat per a un =
+client
+> itali=C3=A0 i el seg=C3=BCent disponible per a nosaltres =C3=A9s el lot del=
+ 18/5
+> amb arribada a magatzem Barcelona dimarts 19/5 o dimecres 20/5.
+>
+> Si vols accelerar:
+>
+> A) Compressor de stock del magatzem central de Madrid (en queden 2)
+>    =E2=80=94 afegint transport urgent: 200 =E2=82=AC extra, lliurament dime=
+cres 6/5
+>    o dijous 7/5.
+>
+> B) Esperar al lot del 18/5 =E2=80=94 sense cost addicional.
+>
+> Necessito decisi=C3=B3 avui abans de les 15:00. Disculpa el contratemps,
+> Jordi =E2=80=94 ja saps que aix=C3=B2 no passa sovint.
+>
+> Carla Mestre
+> Account Manager =E2=80=94 Hitecsa
+
+________________________________________
+De: Albert Dom=C3=A8nech <albert.domenech@tecnoplastic.cat>
+Enviado: Wednesday, 29 de April de 2026 10:42
+Para: Jordi Cervera <jcervera@geinstal.com>
+CC: Marta Rovira <marta.rovira@tecnoplastic.cat>
+Asunto: RE: Pressupost P-2026-0418 =E2=80=94 substituci=C3=B3 compressor refr=
+edadora
+
+> Jordi,
+>
+> OK al pressupost P-2026-0418 amb Bitzer original (la difer=C3=A8ncia del
+> Frascold no compensa els riscos d'integraci=C3=B3). Confirmem l'extensi=C3=
+=B3
+> de garantia a 24 mesos (+240 =E2=82=AC).
+>
+> Total aprovat: 7.084,20 =E2=82=AC + IVA.
+>
+> L'ordre de comanda formal te l'envia la Marta avui mateix per al teu
+> arxiu. Procedeix amb la comanda a Hitecsa.
+>
+> L'informe d'avaria d'en Joan, quan el tinguem, tamb=C3=A9 ens va b=C3=A9 per
+> a la conversa amb ATC. Gr=C3=A0cies.
+>
+> Albert
+
+________________________________________
+De: Jordi Cervera <jcervera@geinstal.com>
+Enviado: Tuesday, 28 de April de 2026 13:08
+Para: Albert Dom=C3=A8nech <albert.domenech@tecnoplastic.cat>
+CC: Marta Rovira <marta.rovira@tecnoplastic.cat>, Pere Sol=C3=A0 <psola@geins=
+tal.com>, Joan Vil=C3=A0 <jvila@geinstal.com>
+Asunto: RE: Pressupost P-2026-0418 =E2=80=94 substituci=C3=B3 compressor refr=
+edadora
+
+> Albert,
+>
+> Les dues respostes:
+>
+> 1) Bitzer vs Frascold. Tens ra=C3=B3 que el Frascold ZB76 =C3=A9s m=C3=A9s =
+barat, per=C3=B2
+>    en aquesta WCH-N 802 concreta no =C3=A9s intercanviable directe =E2=80=
+=94 l'arrancada
+>    =C3=A9s diferent (el WCH-N porta arrancada part-winding i el ZB76 est=C3=
+=A0ndard
+>    =C3=A9s Direct-On-Line). Es podria muntar amb un arrancador extern per=
+=C3=B2
+>    afegeix component al quadre i un Frascold de la s=C3=A8rie compatible
+>    (la Q5 amb part-winding) val pr=C3=A0cticament el mateix que el Bitzer.
+>    He demanat cotitzaci=C3=B3 a la Carla de Hitecsa i a en Ramon de
+>    Friodirecte per al Frascold compatible =E2=80=94 si el preu millora un 8=
+%+,
+>    els hi canviem. Te'n dir=C3=A9 dem=C3=A0 al mat=C3=AD.
+>
+> 2) Garantia. La de Bitzer =C3=A9s 24 mesos de f=C3=A0brica sobre el compres=
+sor i
+>    12 mesos sobre la nostra instal=C2=B7laci=C3=B3. Total m=C3=ADnim 12 mes=
+os sobre
+>    l'intervenci=C3=B3 completa. Si l'aval =C3=A9s insuficient, podem amplia=
+r a
+>    24 mesos sobre tota la instal=C2=B7laci=C3=B3 amb un suplement de 240 =
+=E2=82=AC (=C3=A9s
+>    l'extensi=C3=B3 que tenim concertada amb la nostra asseguran=C3=A7a).
+>
+> 3) Informe d'avaria =E2=80=94 en Joan el t=C3=A9 redactat. Te'l passa dem=
+=C3=A0 al mat=C3=AD
+>    amb el segell. Inclou les captures del log SCADA amb les alarmes E02
+>    des de febrer i el dictamen t=C3=A8cnic sobre qu=C3=A8 hauria d'haver de=
+tectat
+>    ATC al preventiu. =C3=9Atil per a la reclamaci=C3=B3.
+>
+> Per la urg=C3=A8ncia =E2=80=94 necessito la teva confirmaci=C3=B3 definitiv=
+a del prove=C3=AFdor
+> dem=C3=A0 29/4 abans de les 11:00 perqu=C3=A8 la comanda arribi a temps.
+>
+> Jordi
+
+________________________________________
+De: Albert Dom=C3=A8nech <albert.domenech@tecnoplastic.cat>
+Enviado: Tuesday, 28 de April de 2026 12:14
+Para: Jordi Cervera <jcervera@geinstal.com>
+CC: Marta Rovira <marta.rovira@tecnoplastic.cat>, Pere Sol=C3=A0 <psola@geins=
+tal.com>
+Asunto: RE: Pressupost P-2026-0418 =E2=80=94 substituci=C3=B3 compressor refr=
+edadora
+
+> Hola Jordi,
+>
+> L'import est=C3=A0 m=C3=A9s o menys en l=C3=ADnia amb el que esper=C3=A0vem=
+ (la Marta ja
+> m'havia avan=C3=A7at l'estimaci=C3=B3 informal d'en Joan). Per=C3=B2 abans =
+de donar
+> l'OK necessito que m'aclareixis dos punts:
+>
+> 1) Bitzer =C3=A9s la nostra opci=C3=B3? S=C3=A9 que Daikin i Frascold tenen=
+ models
+>    compatibles. La difer=C3=A8ncia de preu d'un Frascold ZB76 equivalent al
+>    Bitzer 6FE-50Y =C3=A9s substancial (uns 1.000 =E2=82=AC menys segons cot=
+itzacions
+>    que tenim d'altres obres). M'agradaria saber per qu=C3=A8 anem a Bitzer.
+>
+> 2) Garantia del compressor nou? Que sigui m=C3=A9s llarga que els 6 mesos
+>    t=C3=ADpics d'ATC. Quan trigueu en lliurar l'informe d'avaria? Estem
+>    valorant reclamar a ATC el preventiu del desembre i necessitem el
+>    certificat amb les conclusions d'en Joan.
+>
+> Quan a la urg=C3=A8ncia =E2=80=94 entenc que avui mateix has de tancar la c=
+omanda.
+> T'ho responem abans de les 16:00 s=C3=AD o s=C3=AD.
+>
+> Albert Dom=C3=A8nech
+> Director Producci=C3=B3 =E2=80=94 Tecnopl=C3=A0stic
+
+________________________________________
+De: Jordi Cervera <jcervera@geinstal.com>
+Enviado: Tuesday, 28 de April de 2026 10:22
+Para: Marta Rovira <marta.rovira@tecnoplastic.cat>
+CC: Albert Dom=C3=A8nech <albert.domenech@tecnoplastic.cat>, Pere Sol=C3=A0 <=
+psola@geinstal.com>
+Asunto: Pressupost P-2026-0418 =E2=80=94 substituci=C3=B3 compressor refredad=
+ora
+
+> Bon dia Marta,
+>
+> T'envio el pressupost de la intervenci=C3=B3 (adjunt). Resumeixo:
+>
+> TOTAL: 6.844,20 =E2=82=AC + IVA
+>
+> Composici=C3=B3:
+> - Compressor Bitzer 6FE-50Y nou .. 4.155 =E2=82=AC
+> - Materials i refrigerant ........   595 =E2=82=AC
+> - M=C3=A0 d'obra + despla=C3=A7ament .......   860 =E2=82=AC
+> - Marge industrial ............... 1.234 =E2=82=AC
+>
+> Termini de lliurament del compressor: 3-5 dies laborables (la Carla de
+> Hitecsa em confirma per a dimarts vinent 5/5 com a m=C3=A0xim).
+>
+> Termini d'instal=C2=B7laci=C3=B3: el mateix dia que arribi el compressor po=
+dem
+> muntar-lo. Si arriba dimarts, dimecres 6/5 la refredadora torna a estar
+> al 100%.
+>
+> Et necessito l'OK avui per a poder fer la comanda a Hitecsa aquesta tarda
+> i no perdre el lot de 4-5 dies. Si dem=C3=A0 al mat=C3=AD encara no he disp=
+arat
+> la comanda, segurament passa a 7-8 dies perqu=C3=A8 el seg=C3=BCent lot ja =
+no
+> =C3=A9s el de magatzem.
+>
+> Salutacions,
+> Jordi
+
+________________________________________
+De: Pere Sol=C3=A0 <psola@geinstal.com>
+Enviado: Tuesday, 28 de April de 2026 09:48
+Para: Jordi Cervera <jcervera@geinstal.com>
+Asunto: RE: Pressupost urgent =E2=80=94 substituci=C3=B3 compressor Bitzer 6F=
+E-50Y Tecnopl=C3=A0stic
+
+> Jordi,
+>
+> Pressupost adjunt (P-2026-0418). Resum:
+>
+> - Compressor Bitzer 6FE-50Y .............. 4.155,00 =E2=82=AC (descompte 15=
+% Hitecsa)
+> - Electroventilador condensador 850mm ....    95,00 =E2=82=AC
+> - R-410A 4 kg ............................   320,00 =E2=82=AC
+> - Materials varis (filtre deshidratador,
+>   v=C3=A0lvula Schrader, oli POE, juntes) .....   180,00 =E2=82=AC
+> - M=C3=A0 d'obra (8h t=C3=A8cnic + 6h ajudant) ......  720,00 =E2=82=AC
+> - Despla=C3=A7ament + retirada compressor avariat   140,00 =E2=82=AC
+>                                           -----------
+> SUBTOTAL ................................. 5.610,00 =E2=82=AC
+> Marge industrial 22% .....................  1.234,20 =E2=82=AC
+>                                           -----------
+> TOTAL SENSE IVA .......................... 6.844,20 =E2=82=AC
+>
+> Terminis:
+> - Compressor a magatzem Hitecsa Barber=C3=A0 =E2=80=94 Carla confirma 3-5 d=
+ies
+>   laborables (preveure dilluns-dimecres setmana vinent).
+> - Instal=C2=B7laci=C3=B3: 1 dia laboral des de recepci=C3=B3 del compressor.
+>
+> Validesa pressupost: 15 dies.
+>
+> Pere Sol=C3=A0
+> Departament d'Estudis =E2=80=94 GEINSTAL
+
+________________________________________
+De: Jordi Cervera <jcervera@geinstal.com>
+Enviado: Monday, 27 de April de 2026 14:35
+Para: Pere Sol=C3=A0 <psola@geinstal.com>
+CC: Joan Vil=C3=A0 <jvila@geinstal.com>
+Asunto: Pressupost urgent =E2=80=94 substituci=C3=B3 compressor Bitzer 6FE-50=
+Y Tecnopl=C3=A0stic
+
+> Pere,
+>
+> Em prepares pressupost urgent per a Tecnopl=C3=A0stic? Detall:
+>
+> - 1=C3=97 compressor Bitzer 6FE-50Y (substituci=C3=B3 del 2 de la WCH-N 802=
+).
+> - 1=C3=97 electroventilador condensador (refer=C3=A8ncia segons placa, en J=
+oan
+>   te la passa a part).
+> - M=C3=A0 d'obra: 1 t=C3=A8cnic + ajudant, ~6h instal=C2=B7laci=C3=B3 + 2h =
+posada en marxa
+>   i rec=C3=A0rrega R-410A (l'aprofitem el m=C3=A0xim possible, calcula 4 kg
+>   reposici=C3=B3).
+> - Despla=C3=A7ament Sant Cugat.
+>
+> Necessito el pressupost MAJ=C3=80 DEM=C3=80 MAT=C3=8D (28/4) per enviar-lo =
+al
+> client. Producci=C3=B3 parada parcialment.
+>
+> Hitecsa t=C3=A9 el compressor, els la Carla acaba de confirmar disponibilit=
+at
+> en magatzem central (PVP llista 4.890 =E2=82=AC + IVA). Mira si arribem a un
+> preu millor que el meu hist=C3=B2ric (l'any passat vam comprar un 6FE-44Y
+> amb el 18% de descompte).
+>
+> Jordi
+
+________________________________________
+De: Joan Vil=C3=A0 <jvila@geinstal.com>
+Enviado: Monday, 27 de April de 2026 14:08
+Para: Jordi Cervera <jcervera@geinstal.com>, Marta Rovira <marta.rovira@tecno=
+plastic.cat>
+Asunto: RE: URGENT =E2=80=94 Avaria refredadora nau producci=C3=B3 Sant Cugat
+
+> Bona tarda,
+>
+> Ja hi he estat. Diagn=C3=B2stic:
+>
+> 1. Compressor 2 (Bitzer 6FE-50Y) avariat =E2=80=94 fuita interna al cap sup=
+erior,
+>    l'oli ha entrat al circuit de desc=C3=A0rrega. Press=C3=B2stat HP saltat=
+. El
+>    compressor est=C3=A0 KO, no recuperable. Cal SUBSTITUIR-LO.
+>
+> 2. Compressor 1 =E2=80=94 el soroll que report=C3=A0veu =C3=A9s real: rodam=
+ent de
+>    l'electroventilador del condensador rascant. Encara aguanta per=C3=B2 el
+>    substituirem aprofitant la intervenci=C3=B3 (pe=C3=A7a econ=C3=B2mica, 9=
+5 =E2=82=AC + m=C3=A0
+>    d'obra).
+>
+> 3. He posat la refredadora en mode degradat (nom=C3=A9s compressor 1 +
+>    ventiladors a m=C3=A0xim). Donar=C3=A0 ~60% de capacitat t=C3=A8rmica. L=
+a nau es
+>    pot mantenir a 26-27 =C2=B0C avui amb les portes industrials tancades.
+>    No =C3=A9s suficient per tornar a engegar les 4 l=C3=ADnies a la vegada =
+per=C3=B2 s=C3=AD
+>    per dues.
+>
+> He demanat pressupost del compressor a Hitecsa (Carla Mestre, en c=C3=B2pia
+> en el seg=C3=BCent correu del Pere). Sense comprom=C3=ADs, terminis t=C3=AD=
+pics
+> 3-5 dies laborables.
+>
+> NOTA =E2=80=94 la garantia d'ATC NO cobreix el compressor 2 perqu=C3=A8 el
+> manteniment preventiu del desembre est=C3=A0 reportat com a "OK general"
+> i el log SCADA mostra alarmes E02 intermitents des de febrer que ning=C3=BA
+> va escalar. ATC va passar el preventiu per=C3=B2 no va detectar-les.
+> Ho documentar=C3=A9 al certificat per si Tecnopl=C3=A0stic vol reclamar.
+>
+> Joan Vil=C3=A0
+> T=C3=A8cnic Senior =E2=80=94 GEINSTAL
+
+________________________________________
+De: Marta Rovira <marta.rovira@tecnoplastic.cat>
+Enviado: Monday, 27 de April de 2026 09:14
+Para: Jordi Cervera <jcervera@geinstal.com>
+CC: Joan Vil=C3=A0 <jvila@geinstal.com>
+Asunto: RE: URGENT =E2=80=94 Avaria refredadora nau producci=C3=B3 Sant Cugat
+
+> Correcte, ATC va fer el preventiu el 18 de desembre. Tinc el
+> certificat en pdf, te'l passo si fa falta. Et confirmo que la garantia
+> de la intervenci=C3=B3 era de 6 mesos (fins a 18 de juny).
+>
+> Una nota: el compressor 1 ja fa setmanes que fa un soroll met=C3=A0l=C2=B7l=
+ic
+> quan arrenca. Ho vam reportar per=C3=B2 ATC va dir que era normal. Si en Jo=
+an
+> vol mirar-s'ho de pas...
+>
+> Gr=C3=A0cies pel timing.
+> M.
+
+________________________________________
+De: Jordi Cervera <jcervera@geinstal.com>
+Enviado: Monday, 27 de April de 2026 09:02
+Para: Marta Rovira <marta.rovira@tecnoplastic.cat>
+CC: Joan Vil=C3=A0 <jvila@geinstal.com>
+Asunto: RE: URGENT =E2=80=94 Avaria refredadora nau producci=C3=B3 Sant Cugat
+
+> Bon dia Marta,
+>
+> Rebut. Activo l'av=C3=ADs com a P1 (parada de producci=C3=B3). En Joan Vil=
+=C3=A0 sortir=C3=A0
+> cap a Sant Cugat ara mateix, hauria d'arribar cap a les 10:30. Porta
+> analitzador i bomba de buit per si fa falta intervenir sobre el circuit.
+>
+> Et confirmo per WhatsApp quan estigui a la porta.
+>
+> Una pregunta =E2=80=94 el manteniment preventiu de la WCH-N el va fer ATC
+> Refrigeraci=C3=B3n al desembre, oi? Per situar-nos amb el contracte de serv=
+ei.
+>
+> Salutacions,
+> Jordi Cervera
+> Cap de Manteniment =E2=80=94 GEINSTAL
+> +34 932 14 78 90 ext. 214
+
+________________________________________
+De: Marta Rovira <marta.rovira@tecnoplastic.cat>
+Enviado: Monday, 27 de April de 2026 08:43
+Para: Jordi Cervera <jcervera@geinstal.com>
+Asunto: URGENT =E2=80=94 Avaria refredadora nau producci=C3=B3 Sant Cugat
+
+> Bon dia Jordi,
+>
+> Aquest mat=C3=AD a primera hora hem detectat que la refredadora principal d=
+e la
+> nau de producci=C3=B3 (Hitecsa WCH-N 802, sala t=C3=A8cnica 1) no est=C3=A0=
+ refredant. El
+> quadre marca alarma E04 i el compressor 2 no arrenca. Hem hagut d'aturar
+> les l=C3=ADnies d'extrusi=C3=B3 3 i 4 perqu=C3=A8 la temperatura ambient ha=
+ pujat a
+> 32 =C2=B0C i les toler=C3=A0ncies del pol=C3=ADmer se'ns disparen per damun=
+t del 0,15.
+>
+> Necessitem que alg=C3=BA vingui avui mateix. La planta perd aproximadament
+> 1.800 =E2=82=AC/hora amb aquestes dues l=C3=ADnies aturades, i tenim comand=
+a cr=C3=ADtica
+> de Decathlon per dimecres.
+>
+> Quan podeu venir?
+>
+> Salutacions,
+> Marta Rovira
+> Cap de Manteniment =E2=80=94 Tecnopl=C3=A0stic Catalunya SL
+> Pol=C3=ADgon Can Mag=C3=AD, Sant Cugat
+> +34 619 22 14 87
